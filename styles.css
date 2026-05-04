@@ -12,41 +12,16 @@
 }
 
 #home {
-    background-color: white;
-}
-
-#about {
     background-color: #004F62;
 }
 
-#mojito {
-    background-color: #FFDF3F;
+.center{
+    margin: auto;
+    width: 50%;
+    text-align:center;
 }
 
-#palmeas {
-    background-color: #B6FFF6;
-}
-
-#tranquilidad {
-    background-color: #FF6074;
-}
-
-#vacaciones {
-    background-color: #00C2A4;
-}
-
-#main-titles {
-    font-family: main-titles;
-}
-
-h1 {
-    font-family: main-titles;
-}
-
-.homepage {
-    font-size: 40px;
-}
-
-#body-text {
-    font-family: body-text;
+canvas {
+    display: block;
+    margin: auto;
 }
